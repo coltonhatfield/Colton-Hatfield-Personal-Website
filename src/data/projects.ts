@@ -63,6 +63,28 @@ Beyond just presenting information, the portfolio itself is a testament to my **
 
 export const projects: Project[] = [
   {
+    id: 'oracle-vm-monitor',
+    title: 'Oracle Cloud Incident Monitor',
+    year: '2026',
+    description: 'Built a self-hosted incident monitor that checks Docker services and Linux logs, sends phone alerts, and verifies service recovery after operator approval.',
+    longDescription: `
+### What I built
+
+I deployed a Python monitor on Oracle Cloud to track Docker container health, HTTP readiness, recent Linux journal events, and Tailscale routes. Findings appear in a private dashboard and can trigger ntfy phone notifications. The dashboard keeps a record of detections, operator decisions, and verification results.
+
+### How a repair works
+
+When an application stops responding, the monitor presents the evidence and a supported recovery action. After an operator approves, a host-side service rechecks the container identity and failure before issuing a fixed Docker command. The monitor verifies recovery across two follow-up health checks. Security log findings go to manual review. Optional AI analysis receives categorized evidence and supplies diagnostic guidance.
+
+### Live demo walkthrough
+
+1. Stop a demo application container and run a scan. Review the stopped-service incident and approve the restart or start action it proposes.
+2. Follow the verification history until the application reports healthy again.
+3. Write a labeled synthetic security warning and show the manual-review incident and phone notification.
+`,
+    tags: ['Python', 'Docker', 'Linux', 'Tailscale', 'Incident Response'],
+  },
+  {
     id: 'trace-scenario-lab',
     title: 'TRACE Scenario Lab',
     year: '2026',
