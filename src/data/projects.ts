@@ -83,6 +83,7 @@ When an application stops responding, the monitor presents the evidence and a su
 3. Write a labeled synthetic security warning and show the manual-review incident and phone notification.
 `,
     tags: ['Python', 'Docker', 'Linux', 'Tailscale', 'Incident Response'],
+    github: 'https://github.com/coltonhatfield/oracle-vm-monitor',
   },
   {
     id: 'trace-scenario-lab',
